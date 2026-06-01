@@ -1,0 +1,38 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/
+
+# Trained models / generated outputs
+best_model.h5
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Environment variables
+.env
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
